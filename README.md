@@ -39,9 +39,36 @@ python3 -m venv venv
 pip install -r requirements.txt
 ```
 
-## Usage
+## Quick Start (End Users)
+
+**Download the pre-built executable** from the [Releases page](https://github.com/YOUR_USERNAME/voicechat-p2p/releases) (or from GitHub Actions artifacts) – no installation required!
+
+- **Windows**: Download `VoiceChat.exe`, double-click to run
+- **Linux**: Download `VoiceChat`, make executable (`chmod +x VoiceChat`), run
+
+**Note**: The first run may take a few seconds as the executable unpacks itself.
+
+---
+
+## Development / Running from Source
+
+If you want to run from source (contribute, modify, etc.):
 
 ```bash
+# Clone the repo
+cd voice_chat
+
+# Create virtual environment
+python3 -m venv venv
+
+# Activate it
+# Linux: source venv/bin/activate
+# Windows: venv\Scripts\activate
+
+# Install dependencies
+pip install -r requirements.txt
+
+# Run
 python main.py
 ```
 
