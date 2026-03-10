@@ -1,0 +1,6 @@
+# P2P Voice Chat dependencies
+pyaudio>=0.2.11
+opuslib>=3.0.0
+miniupnpc>=2.2
+pyinstaller>=6.0  # for building standalone executables
+# tkinter is usually included with Python (Linux: python3-tk)
