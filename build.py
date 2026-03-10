@@ -41,7 +41,7 @@ def build():
     subprocess.check_call(options)
 
     exe_name = "VoiceChat" + (".exe" if sys.platform == "win32" else "")
-    print(f"\n✅ Build successful! Executable: dist/{exe_name}")
+    print(f"\n[OK] Build successful! Executable: dist/{exe_name}")
     print("Size: ~30-40 MB (includes Python + dependencies)")
     print("\nTo distribute:")
     print(f"  - Copy dist/VoiceChat{'' if sys.platform == 'win32' else ''} to other {sys.platform} machines")
